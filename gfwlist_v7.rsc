@@ -3230,6 +3230,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pximg.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=python.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=qbittorrent.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=qgcmz.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=qgirl.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=qi-gong.me } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=qianbai.tw } on-error={}
@@ -4264,6 +4265,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=w-pool.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=w3s.link } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=waffle1999.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=waifulabs.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=wainao.me } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=walletconnect.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=walletconnect.org } on-error={}
@@ -4507,6 +4509,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xn--noss43i.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xn--oiq.cc } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xn--p8j9a0d9c9a.xn--q9jyb4c } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xn--tiq30f9x7a5ym3tz.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xn--u2u927b.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xn--vuqv2cf7wzyig79c.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=xnpool.com } on-error={}
