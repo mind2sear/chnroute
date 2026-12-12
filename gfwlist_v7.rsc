@@ -644,6 +644,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=businessinsider.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=businesstoday.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=busu.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=buygpt.pro } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=buzzorange.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=buzzsprout.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=bvpn.com } on-error={}
@@ -896,6 +897,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=codeskulptor.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cofacts.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=coffeemanga.to } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cohere.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=coinbase.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=coinbene.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=coinex.com } on-error={}
