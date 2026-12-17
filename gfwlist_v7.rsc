@@ -2659,6 +2659,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mobatek.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mobile01.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mobileways.de } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mobilism.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=moby.to } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mod.io } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=modernchinastudies.org } on-error={}
