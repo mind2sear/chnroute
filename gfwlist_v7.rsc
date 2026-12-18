@@ -1187,6 +1187,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=eevpn.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=efksoft.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=efukt.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=ehgt.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=eic-av.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=eireinikotaerukai.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=eksisozluk.com } on-error={}
@@ -2222,6 +2223,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=itemfix.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=itiger.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=itigerup.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=itsacg.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=itshidden.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=itweet.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=iuhrdf.org } on-error={}
@@ -2828,6 +2830,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nfscofficial.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nftstorage.link } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nga.mil } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nhentai.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nhentai.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nic.cz.cc } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nic.gov } on-error={}
