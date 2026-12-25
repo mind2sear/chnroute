@@ -4321,6 +4321,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=weijingsheng.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=weiming.info } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=weisuo.ws } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=welib.gl } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=welt.de } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=wemigrate.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=wengewang.org } on-error={}
