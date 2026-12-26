@@ -225,6 +225,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=annas-archive.gd } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=annas-archive.gl } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=annas-archive.pk } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=anntw.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=anobii.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=anonfiles.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=anonymouse.org } on-error={}
@@ -309,6 +310,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=asiansexdiary.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=asiaone.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=asiasociety.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=asiatimes.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=ask.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=askstudent.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=askynz.net } on-error={}
@@ -638,10 +640,12 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=bullogger.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=bumingbai.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=bunbunhk.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=bunshun.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=busayari.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=business-humanrights.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=business.page } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=businessinsider.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=businessinsider.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=businesstoday.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=busu.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=buygpt.pro } on-error={}
@@ -725,6 +729,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdn.softlayer.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdn.statically.io } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdninstagram.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdns.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdp1998.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdp2006.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cdpeu.org } on-error={}
@@ -771,6 +776,8 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cherrysave.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cherrytv.one } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chhongbi.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chiangraitimes.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chibanippo.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chii.in } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=china-mmm.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=china-review.com.ua } on-error={}
@@ -828,6 +835,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chromeexperiments.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chromestatus.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cht.com.tw } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=chugoku-np.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=ci-en.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cia.gov } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cici.com } on-error={}
@@ -886,6 +894,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnbbnews.wordpress.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnbeta.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnd.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnews.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnnews.chosun.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnpolitics.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=cnyes.com } on-error={}
@@ -1054,6 +1063,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=devpn.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=devv.ai } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=dh.net } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=diamond.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=diaoyuislands.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=dicarerhome.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=digiland.tw } on-error={}
@@ -1585,6 +1595,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=glass8.eu } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=global.ssl.fastly.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=globaljihad.net } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=globalnewstv.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=globalrescue.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=globalsign.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=globalsign.net } on-error={}
@@ -1902,6 +1913,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=gugumedia.link } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=guishan.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=gumroad.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=gunosy.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=gunsamerica.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=gutteruncensored.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=gvlib.com } on-error={}
@@ -2012,6 +2024,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hmvdigital.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hnjhj.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hojemacau.com.mo } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hokkaido-np.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hola.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hola.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hole.thu.monster } on-error={}
@@ -2089,6 +2102,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hyperbeam.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hyperrate.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=hypothes.is } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=i-meihua.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=i-scmp.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=i.111666.best } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=i.lithium.com } on-error={}
@@ -2234,6 +2248,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=ixquick.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=iyouport.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=iyouport.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=j-cast.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=j.mp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=jable.tv } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=jamestown.org } on-error={}
@@ -2255,6 +2270,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=javlibrary.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=javmobile.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=javseen.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=jbpress.ismedia.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=jcpenney.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=jellyfin.xeton.dev } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=jex.com } on-error={}
@@ -2304,6 +2320,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kagyuoffice.org.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kakao.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kanald.com.tr } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kanaloco.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kannewyork.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kanshifang.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kantie.org } on-error={}
@@ -2342,6 +2359,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kkbox.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kknews.cc } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=knowyourmeme.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kobe-np.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kobo.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kobobooks.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kompozer.net } on-error={}
@@ -2361,6 +2379,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kwcg.ca } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kwongwah.com.my } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kxsw.life } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kyoto-np.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kzaobao.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=kzeng.info } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=lab.skk.moe } on-error={}
@@ -2509,6 +2528,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=magpie.cyou } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mahjongsoul.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=main-ecnpaper-economist.content.pugpig.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mainichi.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=maiplus.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=makemymood.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=mandiant.com } on-error={}
@@ -2796,7 +2816,9 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newmitbbs.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newpppp.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.ebc.net.tw } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.livedoor.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.mt.co.kr } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.ntv.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.seehua.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.tvbs.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news.ycombinator.com } on-error={}
@@ -2804,8 +2826,10 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=news18.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newsancai.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newsblur.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newsdig.tbs.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newshub.co.nz } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newsmax.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newspicks.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newstamago.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newstapa.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=newstatesman.com } on-error={}
@@ -2838,6 +2862,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=niceduck.me } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nicoseiga.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nicovideo.jp } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nifty.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nightswatch.top } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nijigem.by } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nikke-en.com } on-error={}
@@ -2847,6 +2872,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nikkei.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=ninjaproxy.ninja } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nirsoft.net } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nishinippon.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nitter.cc } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=nitter.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=niu.moe } on-error={}
@@ -2933,6 +2959,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=okayfreedom.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=okcoin.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=okex.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=okinawatimes.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=okk.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=oklink.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=okpool.me } on-error={}
@@ -3108,6 +3135,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pinterest.ph } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pinterest.pt } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pinterest.se } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pinview.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pixeldrain.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pixelqi.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=pixiv.net } on-error={}
@@ -3183,6 +3211,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=presentation.new } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=presentationzen.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=president.ir } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=president.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=presidentlee.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=prestige-av.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=primevideo.com } on-error={}
@@ -3534,9 +3563,11 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=slides.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=slides.new } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=slideshare.net } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=slownews.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=slutmoonbeam.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=sm-miracle.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=smartdnsproxy.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=smartnews.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=smh.com.au } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=smn.news } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=snapseed.com } on-error={}
@@ -3724,6 +3755,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taiwanjustice.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taiwanncf.org.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taiwannews.com.tw } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taiwantimes.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taiwantoday.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taiwantt.org.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=talkatone.com } on-error={}
@@ -3738,6 +3770,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tapatalk.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taptap.io } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tardigrade.io } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taronews.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tarr.uspto.gov } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taup.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=taweet.com } on-error={}
@@ -3779,6 +3812,9 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tg-me.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tg.dev } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tgstat.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=thaiexaminer.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=thaipbsworld.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=thaipublica.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=the-sun.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=theatlantic.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=theatrum-belli.com } on-error={}
@@ -3929,6 +3965,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=token.im } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tokenlon.im } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tokenplus.app } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tokyo-np.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tokyo-porn-tube.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tokyocn.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tomp3.cc } on-error={}
@@ -4070,6 +4107,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=twtkr.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=twttr.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tx.me } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=txbiz.tv-tokyo.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tybio.com.tw } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=tycool.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=typepad.com } on-error={}
@@ -4465,6 +4503,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=www.websnapr.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=www.xicons.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=www.zensur.freerk.com } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=www3.nhk.or.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=wxw.cat } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=wxw.moe } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=x-art.com } on-error={}
@@ -4576,6 +4615,7 @@
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=yobit.net } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=yobt.tv } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=yogichen.org } on-error={}
+:do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=yomiuri.co.jp } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=you-get.org } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=you.com } on-error={}
 :do { add forward-to=$dnsserver type=FWD match-subdomain=yes name=youjizz.com } on-error={}
